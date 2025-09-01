@@ -1,18 +1,12 @@
+
 "use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AreaChart, Settings, Wand2 } from "lucide-react";
+import { AreaChart, Settings, Wand2, LayoutTemplate, Tag, Contact } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 import { Logo } from "@/components/icons";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from "@/components/ui/tooltip";
-
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -20,6 +14,9 @@ export function Sidebar() {
   const navItems = [
     { href: "/", label: "Generator", icon: Wand2 },
     { href: "/analysis", label: "Analysis", icon: AreaChart },
+    { href: "/templates", label: "Templates", icon: LayoutTemplate },
+    { href: "/pricing", label: "Pricing", icon: Tag },
+    { href: "/contacts", label: "Contacts", icon: Contact },
     { href: "/settings", label: "Settings", icon: Settings },
   ];
 
@@ -59,6 +56,9 @@ export function MobileSidebar() {
     const navItems = [
         { href: "/", label: "Generator", icon: Wand2 },
         { href: "/analysis", label: "Analysis", icon: AreaChart },
+        { href: "/templates", label: "Templates", icon: LayoutTemplate },
+        { href: "/pricing", label: "Pricing", icon: Tag },
+        { href: "/contacts", label: "Contacts", icon: Contact },
         { href: "/settings", label: "Settings", icon: Settings },
     ];
     return (
