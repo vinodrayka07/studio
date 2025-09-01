@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { MobileSidebar } from "./sidebar";
+import { ThemeToggle } from "../theme-toggle";
 
 export function Header() {
   return (
@@ -29,6 +30,7 @@ export function Header() {
       </Sheet>
       <div className="w-full flex-1" />
       <div className="flex items-center gap-4">
+        <ThemeToggle />
         <Button variant="outline">Sign In</Button>
         <Button>Get Started</Button>
       </div>
